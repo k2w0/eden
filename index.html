@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에덴 생활 공동체 카페</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@300;500;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f2;font-family:'Noto Sans KR',sans-serif;color:#222}
+a{color:#333;text-decoration:none}a:hover{color:#3f6a2a;text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sf{font-family:'Noto Serif KR',serif}
+.box{background:#fff;border:1px solid #e3e5de}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.top{background:#fff;border-bottom:1px solid #e3e5de}
+.top .wrap{padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.top nav{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:#555;margin-left:auto}
+.banner{position:relative;height:230px;overflow:hidden;background:#a7c2dc}
+.banner .ov{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(255,253,236,.55),rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,0) 50%,rgba(20,40,18,.35))}
+.banner .txt{position:absolute;left:0;right:0;top:54px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.body{padding-top:14px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+aside{flex:1 1 200px;max-width:220px;min-width:0;display:flex;flex-direction:column;gap:10px}
+main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:14px}
+@media (max-width:820px){aside{max-width:none}}
+.tabs{display:flex;border-bottom:1px solid #e3e5de}
+.tabs button{flex:1;padding:11px 0;min-height:40px;border:none;background:#f7f8f4;font:400 12px 'Noto Sans KR',sans-serif;color:#888;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;font-weight:700;color:#222;border-bottom:2px solid #2c4a2a}
+.pane{padding:14px;font-size:12px;color:#555;line-height:1.9}
+.btn1{display:block;text-align:center;padding:11px 0;background:#2c4a2a;color:#fff!important;font-size:13px;font-weight:500}
+.btn2{display:block;text-align:center;padding:10px 0;border:1px solid #d5d9cf;color:#333;font-size:13px}
+.mh{font:700 12px/1 'Noto Sans KR',sans-serif;color:#222;padding:14px 14px 8px}
+.mi{display:flex;align-items:center;gap:6px;padding:5px 14px 5px 22px;font-size:12.5px;line-height:1.5;color:#444}
+.mi:before{content:'';width:3px;height:3px;background:#9aa695;flex:none}
+.hero{position:relative;height:340px;overflow:hidden;background:#dfe9d0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:14px}
+.tile{display:flex;flex-direction:column;border:1px solid #e3e5de;text-decoration:none!important}
+.timg{position:relative;display:block;height:150px;overflow:hidden}
+.tbody{display:flex;align-items:center;gap:8px;padding:10px 12px}
+.ttx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ttx b{font-size:14px;color:#222}.ttx small{font-size:11.5px;color:#777}
+.arr{width:24px;height:24px;background:#2c4a2a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.ico{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;border:1px solid #eef0ea;text-decoration:none!important}
+.circ{width:64px;height:64px;border-radius:50%;background:#eef3e6;display:flex;align-items:center;justify-content:center}
+.ico small{font-size:10px;color:#999}.ico b{font-size:13px;font-weight:500;color:#222}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:12.5px}
+th{color:#777;font-size:11.5px;font-weight:500;padding:9px 8px;border-bottom:1px solid #e3e5de}
+td{padding:10px 8px;border-bottom:1px solid #f0f1ec}
+th:first-child,td:first-child{padding-left:16px;text-align:left}
+.c{text-align:center;color:#555}.g{color:#888}
+.tag{color:#3f6a2a;font-weight:500}.red{color:#c0392b;font-weight:700}.bold{font-weight:700}.del{color:#aaa;font-style:italic}.cm{color:#c0392b;font-size:11px}
+.ending{position:relative;height:220px;overflow:hidden;background:#2d3e5c}
+footer{border-top:1px solid #e3e5de;background:#fff}
+footer .wrap{padding:18px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:11.5px;color:#777}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+<span class="sf" style="font-weight:700;font-size:17px;color:#3f6a2a">에덴넷</span><span style="font-size:13px;color:#555">카페</span>
+<nav aria-label="포털 메뉴"><a href="#">카페홈</a><a href="#">이웃</a><a href="#">가입카페</a><a href="#">새글 <b style="color:#c0392b">3</b></a><a href="#">내소식</a><a href="#">채팅</a><span style="color:#222;font-weight:500">요한 성도님 ▾</span></nav>
+</div></div>
+
+<div class="wrap"><div class="banner">
+<img class="ph" src="images/windmill.jpg" alt="초록 언덕 위 풍력발전기" style="object-position:center 55%">
+<div class="ov"></div>
+<div class="txt">
+<span style="font-size:11px;letter-spacing:.3em;color:#2c4a2a;background:rgba(255,255,255,.75);padding:4px 12px;border-radius:12px">聖臨會 公式 카페</span>
+<h1 class="sf" style="margin:0;font-weight:700;font-size:46px;color:#fff;text-shadow:0 2px 16px rgba(30,60,40,.6)">에덴 생활 공동체</h1>
+<span class="sf" style="font-size:16px;color:#fff;text-shadow:0 1px 8px rgba(20,40,18,.7)">오늘도 낙원에서, 천사와 함께</span>
+</div></div></div>
+
+<div class="wrap body">
+<aside>
+<div class="box">
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="info">카페정보</button>
+<button role="tab" aria-selected="false" data-t="mine">나의활동</button>
+</div>
+<div class="pane" id="info">
+<div style="display:flex;gap:10px;align-items:center">
+<img src="images/daisies.jpg" alt="카페 대표 이미지" style="width:58px;height:58px;object-fit:cover;border:1px solid #e3e5de">
+<div style="line-height:1.6"><b style="color:#222">성림회 본부</b> <span style="font-size:10px;color:#3f6a2a">매니저</span><br>2026.04.17 개설<br><a href="#" style="color:#3f6a2a">카페소개</a></div>
+</div>
+<div style="border-top:1px solid #eef0ea;padding-top:10px;margin-top:10px">
+<div><b style="color:#222">성도 등급</b> · 正會員</div><div>멤버 · 전원 에덴 거주</div><div>초대 · 불가 (외부 없음)</div>
+</div>
+</div>
+<div class="pane" id="mine" hidden>
+<div><b style="color:#222">요한</b> 성도님</div><div>가입 2026.04.29 · 동관 3층</div><div>내가 쓴 글 12 · 댓글 41</div><div>필사 진행 · 第三篇</div>
+</div>
+<div style="padding:0 14px 14px;display:flex;flex-direction:column;gap:6px">
+<a href="#" class="btn1">카페 글쓰기</a><a href="#" class="btn2">카페 채팅</a>
+</div>
+</div>
+<form class="box" style="padding:8px;display:flex;gap:4px" onsubmit="return false">
+<label for="cs" class="sr">카페 검색</label>
+<input id="cs" placeholder="카페 검색" style="flex:1;min-width:0;border:1px solid #d5d9cf;padding:7px 8px;font-size:12px">
+<button style="border:none;background:#3f6a2a;color:#fff;font-size:12px;padding:0 10px;min-height:32px">검색</button>
+</form>
+<nav class="box" aria-label="게시판 목록" style="padding-bottom:10px">
+<a href="#" class="mh" style="display:flex;justify-content:space-between;border-bottom:1px solid #eef0ea;padding-bottom:12px">전체글보기 <span style="color:#3f6a2a">新</span></a>
+<div class="mh">공지 · 필독</div><a href="#" class="mi">창립 48주년 공식 기록</a><a href="#" class="mi">에덴 생활 수칙</a><a href="#" class="mi">배급 · 식단 안내</a><div class="mh">신앙</div><a href="#" class="mi">오늘의 성구</a><a href="#" class="mi">성약서 필사 인증</a><a href="#" class="mi">교리 문답</a><a href="#" class="mi">기도 제목</a><div class="mh">생활</div><a href="#" class="mi">노역 배정표</a><a href="#" class="mi">분실물 · 습득물</a><a href="#" class="mi">나눔 장터</a><a href="#" class="mi">자유게시판</a><div class="mh">천사</div><a href="#" class="mi">천사 목격 보고</a><a href="#" class="mi">봉헌 안내</a><div class="mh">상담</div><a href="#" class="mi">상담실 신청</a><a href="#" class="mi">익명 고해함</a>
+</nav>
+<div class="box" style="padding:12px 14px;font-size:11.5px;line-height:1.7;color:#666"><b style="color:#222">이 카페는</b> 에덴 내부망에서만 열람할 수 있습니다. 외부 접속 기록 0건.</div>
+</aside>
+
+<main>
+<div class="box" style="padding:14px">
+<div class="hero">
+<img class="ph" src="images/cathedral.jpg" alt="빛이 쏟아지는 폐허 성당">
+<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(255,253,236,.7),rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,0) 35%,rgba(20,40,18,.45))"></div>
+<div style="position:absolute;left:0;right:0;top:46px;text-align:center;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:#2c4a2a">Welcome to Eden</span>
+<span class="sf" style="font-weight:700;font-size:40px;color:#fff;text-shadow:0 2px 18px rgba(30,50,30,.65)">여기는 낙원입니다</span>
+</div>
+<div class="sf" style="position:absolute;left:24px;right:24px;bottom:22px;text-align:center;font-size:15px;line-height:1.7;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55)">주께서 처음의 세계를 기억하시니 낙원은 사라진 것이 아니라 아직 돌아오지 아니한 것이라<br><span style="font-size:12px">— 聖約書 第五篇 1章 1節</span></div>
+</div>
+<div class="tiles"><a href="#" class="tile"><span class="timg"><img class="ph" src="images/daisies.jpg" alt="하늘을 향해 핀 데이지" loading="lazy"></span><span class="tbody"><span class="ttx"><b>오늘의 성구</b><small>매일 아침 한 구절씩</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/cloud.jpg" alt="초원 위 구름" loading="lazy"></span><span class="tbody"><span class="ttx"><b>성약서 필사</b><small>필사 인증하고 등업하기</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/sky.jpg" alt="구름 위로 번지는 햇빛" loading="lazy"></span><span class="tbody"><span class="ttx"><b>교리 문답</b><small>원죄 · 본성 · 성화 · 대정화 · 성약</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/field.jpg" alt="바람에 눕는 청보리밭" loading="lazy"></span><span class="tbody"><span class="ttx"><b>배급 · 식단</b><small>이번 주 배급 일정</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/hand.jpg" alt="햇빛을 향해 뻗은 손" loading="lazy"></span><span class="tbody"><span class="ttx"><b>기도 제목</b><small>함께 기도해 주세요</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/city.jpg" alt="안개에 잠긴 빌딩" loading="lazy"></span><span class="tbody"><span class="ttx"><b>천사 목격 보고</b><small>담장 너머 천사를 보셨나요</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/youth.jpg" alt="풀밭에 모여 앉은 청년들" loading="lazy"></span><span class="tbody"><span class="ttx"><b>청년부 모임</b><small>안식일 오후, 언덕에서</small></span><span class="arr" aria-hidden="true">→</span></span></a><a href="#" class="tile"><span class="timg"><img class="ph" src="images/running.jpg" alt="언덕 위를 달리는 사람들" loading="lazy"></span><span class="tbody"><span class="ttx"><b>공동체 산책</b><small>울타리 안쪽 코스만 이용해 주세요</small></span><span class="arr" aria-hidden="true">→</span></span></a></div>
+<div class="icons"><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4M5 22V11l7-5 7 5v11M9 22v-5a3 3 0 0 1 6 0v5"/></svg></span><small>CHAPEL</small><b>예배당</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-1.5 10h-13zM8 10V7a4 4 0 0 1 8 0v3"/></svg></span><small>RATION</small><b>배급소</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12M4 4h16v16H4z"/></svg></span><small>CLINIC</small><b>의무실</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6"/></svg></span><small>DORM</small><b>숙소 배정</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6-3 3-6-6zM11 7L3 15l6 6 8-8"/></svg></span><small>LABOR</small><b>노역</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><small>COUNSEL</small><b>상담실</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h3"/></svg></span><small>CONFESS</small><b>고해함</b></a><a href="#" class="ico"><span class="circ"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3f6a2a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span><small>OFFERING</small><b>봉헌</b></a></div>
+</div>
+
+<section class="box">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:2px solid #2c4a2a">
+<h2 style="margin:0;font-size:15px">최신글</h2><a href="#" style="font-size:12px;color:#777">더보기 +</a>
+</div>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>제목</th><th style="width:90px">작성자</th><th style="width:60px">작성일</th><th style="width:52px">조회</th></tr></thead>
+<tbody><tr><td><span class="red">[필독]</span> <span class="bold">외곽 울타리 근처 출입을 삼가 주십시오</span> <b class="cm"></b></td><td class="c">성림회 본부</td><td class="c g">12.09</td><td class="c g">412</td></tr><tr><td><span class="tag">[성구]</span> <span class="">천사에게는 이름이 없으며 죄 또한 없다</span> <b class="cm">[18]</b></td><td class="c">관리부</td><td class="c g">12.09</td><td class="c g">377</td></tr><tr><td><span class="tag">[필사]</span> <span class="">第三篇 墮落 필사 30일차 인증합니다</span> <b class="cm">[9]</b></td><td class="c">요한</td><td class="c g">12.08</td><td class="c g">96</td></tr><tr><td><span class="tag">[배급]</span> <span class="">오늘 감자국 정말 따뜻했어요 감사합니다</span> <b class="cm">[12]</b></td><td class="c">마리아</td><td class="c g">12.08</td><td class="c g">141</td></tr><tr><td><span class="tag">[목격]</span> <span class="">동쪽 담장 너머 천사 셋, 해 질 녘에 봤습니다</span> <b class="cm">[27]</b></td><td class="c">야고보</td><td class="c g">12.07</td><td class="c g">288</td></tr><tr><td><span class="tag">[자유]</span> <span class="">옆방 형제님이 며칠째 안 보이시는데 아시는 분…</span> <b class="cm">[1]</b></td><td class="c">베드로</td><td class="c g">12.06</td><td class="c g">203</td></tr><tr><td><span class="tag">[봉헌]</span> <span class="">이번 달 봉헌자 안내 (명단 비공개)</span> <b class="cm"></b></td><td class="c">성림회 본부</td><td class="c g">12.06</td><td class="c g">350</td></tr><tr><td><span class=""></span> <span class="del">관리자에 의해 삭제된 게시글입니다.</span> <b class="cm"></b></td><td class="c">—</td><td class="c g">12.05</td><td class="c g">—</td></tr></tbody>
+</table></div>
+</section>
+
+<div class="ending">
+<img class="ph" src="images/horizon.jpg" alt="지평선 위에서 빛나는 한 점의 빛" style="object-position:center 55%">
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,34,52,.6),rgba(20,34,52,0) 60%)"></div>
+<div class="sf" style="position:absolute;left:24px;top:26px;right:24px;color:#fff;font-size:18px;line-height:1.6;text-shadow:0 1px 10px rgba(0,0,0,.5)">에덴 외부의 인류는 전멸하였습니다.<br><span style="font-size:13px;opacity:.9">— 교단 공식 발표</span></div>
+</div>
+</main>
+</div>
+
+<footer><div class="wrap"><span>에덴넷 카페 · 聖臨會 에덴 종합수련원</span><span>카페 신고 · 운영 원칙 · 봉헌 안내</span></div></footer>
+
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected', x===b ? 'true' : 'false'); document.getElementById(x.dataset.t).hidden = x!==b;});
+  });
+});
+</script>
+</body>
+</html>
